@@ -1,0 +1,185 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.container.data-v-1cf27b2a {
+  padding: 60px 24px;
+  background: #fff;
+  min-height: 100vh;
+}
+.header.data-v-1cf27b2a {
+  margin-bottom: 30px;
+}
+.header .date-label.data-v-1cf27b2a {
+  font-size: 13px;
+  color: #888;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.header .title.data-v-1cf27b2a {
+  display: block;
+  font-size: 34px;
+  font-weight: 800;
+  margin-top: 4px;
+  color: #000;
+}
+.dashboard.data-v-1cf27b2a {
+  background: #000;
+  color: #fff;
+  border-radius: 32px;
+  padding: 40px 24px;
+  margin-bottom: 32px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  /* 1. 性能优化 */
+  will-change: transform, opacity;
+  /* 2. 更加平滑的过渡：缩短时间，去掉过度的回弹，使用标准的 ease-out */
+  transition: transform 0.2s cubic-bezier(0.33, 1, 0.68, 1), opacity 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+  /* 3. 修正后的平级 hover 类 */
+}
+.dashboard.dashboard-active.data-v-1cf27b2a {
+  /* 缩放控制在 0.96，既有压感又显得稳重 */
+  transform: scale(0.96);
+  /* 去掉 brightness，仅使用轻微透明度变化 */
+  opacity: 0.92;
+}
+.dashboard .circle-box.data-v-1cf27b2a {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.dashboard .circle-box .remaining-val.data-v-1cf27b2a {
+  font-size: 64px;
+  font-weight: 800;
+  display: block;
+  line-height: 1;
+}
+.dashboard .circle-box .remaining-unit.data-v-1cf27b2a {
+  font-size: 13px;
+  color: #777;
+  margin-top: 12px;
+  font-weight: 600;
+}
+.dashboard .stats-row.data-v-1cf27b2a {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #222;
+  padding-top: 25px;
+  margin-bottom: 25px;
+}
+.dashboard .stats-row .stat-item.data-v-1cf27b2a {
+  text-align: center;
+}
+.dashboard .stats-row .stat-item .v.data-v-1cf27b2a {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+}
+.dashboard .stats-row .stat-item .l.data-v-1cf27b2a {
+  font-size: 11px;
+  color: #666;
+  margin-top: 4px;
+}
+.dashboard .stats-row .stat-divider.data-v-1cf27b2a {
+  width: 1px;
+  height: 25px;
+  background: #222;
+}
+.dashboard .nutrition-summary .nutri-bar-item.data-v-1cf27b2a {
+  margin-bottom: 15px;
+}
+.dashboard .nutrition-summary .nutri-bar-item.data-v-1cf27b2a:last-child {
+  margin-bottom: 0;
+}
+.dashboard .nutrition-summary .nutri-bar-item .nutri-info.data-v-1cf27b2a {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #aaa;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+.dashboard .nutrition-summary .nutri-bar-item .progress-bg.data-v-1cf27b2a {
+  height: 6px;
+  background: #222;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.dashboard .nutrition-summary .nutri-bar-item .progress-inner.data-v-1cf27b2a {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.dashboard .nutrition-summary .nutri-bar-item .carbs.data-v-1cf27b2a {
+  background: #007aff;
+}
+.dashboard .nutrition-summary .nutri-bar-item .protein.data-v-1cf27b2a {
+  background: #ff9500;
+}
+.dashboard .nutrition-summary .nutri-bar-item .fat.data-v-1cf27b2a {
+  background: #ff3b30;
+}
+.action-section.data-v-1cf27b2a {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.action-section .card-btn.data-v-1cf27b2a {
+  background: #f5f5f7;
+  border-radius: 24px;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+.action-section .card-btn.data-v-1cf27b2a:active {
+  transform: scale(0.98);
+  background: #ebebeb;
+}
+.action-section .card-btn .card-info.data-v-1cf27b2a {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-right: 15px;
+}
+.action-section .card-btn .card-info .card-title.data-v-1cf27b2a {
+  font-size: 18px;
+  font-weight: 700;
+  color: #000;
+  line-height: 1.3;
+  word-break: break-word;
+}
+.action-section .card-btn .card-info .card-desc.data-v-1cf27b2a {
+  font-size: 13px;
+  color: #86868b;
+  margin-top: 4px;
+  line-height: 1.4;
+  word-break: break-word;
+}
+.action-section .card-btn .arrow.data-v-1cf27b2a {
+  font-size: 18px;
+  color: #ccc;
+  font-weight: bold;
+  flex-shrink: 0;
+}

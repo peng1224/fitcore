@@ -1,0 +1,7 @@
+{
+  "name": "manage-Custom-Food",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

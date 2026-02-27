@@ -1,0 +1,208 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+/* 此处保持你之前的 CSS 样式即可，无需大幅修改 */
+.container.data-v-b2d018fa {
+  padding: 20px;
+  background: #F2F2F7;
+  min-height: 100vh;
+}
+.summary-card.data-v-b2d018fa {
+  background: #000;
+  border-radius: 24px;
+  padding: 25px;
+  margin-bottom: 25px;
+  color: #fff;
+}
+.summary-card .summary-header.data-v-b2d018fa {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.summary-card .summary-header .summary-label.data-v-b2d018fa {
+  font-size: 13px;
+  opacity: 0.6;
+  font-weight: 500;
+}
+.summary-card .summary-header .summary-badge.data-v-b2d018fa {
+  background: #34c759;
+  color: #fff;
+  font-size: 10px;
+  padding: 4px 10px;
+  border-radius: 50px;
+  font-weight: 700;
+}
+.summary-card .summary-value.data-v-b2d018fa {
+  font-size: 38px;
+  font-weight: 800;
+  display: block;
+  margin-bottom: 10px;
+  letter-spacing: -1px;
+}
+.summary-card .summary-footer .footer-text.data-v-b2d018fa {
+  font-size: 12px;
+  opacity: 0.5;
+  font-weight: 400;
+}
+.day-group.data-v-b2d018fa {
+  margin-bottom: 30px;
+}
+.day-group .day-header.data-v-b2d018fa {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 0 5px;
+}
+.day-group .day-header .day-date.data-v-b2d018fa {
+  font-size: 17px;
+  font-weight: 800;
+  color: #000;
+}
+.day-group .day-header .net-tag.data-v-b2d018fa {
+  font-size: 11px;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-weight: 700;
+}
+.day-group .day-header .net-tag.deficit.data-v-b2d018fa {
+  background: #E8F5E9;
+  color: #34c759;
+}
+.day-group .day-header .net-tag.surplus.data-v-b2d018fa {
+  background: #FFF3E0;
+  color: #FF9500;
+}
+.day-card.data-v-b2d018fa {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+.day-card .mini-stats.data-v-b2d018fa {
+  font-size: 13px;
+  color: #666;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.day-card .mini-stats .split.data-v-b2d018fa {
+  margin: 0 10px;
+  color: #eee;
+}
+.day-nutri-overview.data-v-b2d018fa {
+  display: flex;
+  justify-content: space-around;
+  background: #F9F9FB;
+  border-radius: 15px;
+  padding: 15px 0;
+  margin-bottom: 20px;
+}
+.day-nutri-overview .n-item.data-v-b2d018fa {
+  text-align: center;
+}
+.day-nutri-overview .n-item .n-val.data-v-b2d018fa {
+  font-size: 16px;
+  font-weight: 800;
+  color: #000;
+  display: block;
+}
+.day-nutri-overview .n-item .n-lab.data-v-b2d018fa {
+  font-size: 10px;
+  color: #999;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.detail-block.data-v-b2d018fa {
+  margin-bottom: 20px;
+}
+.detail-block .block-title.data-v-b2d018fa {
+  font-size: 13px;
+  font-weight: 800;
+  color: #000;
+  margin-bottom: 12px;
+}
+.detail-block .item-row.data-v-b2d018fa {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.detail-block .item-row.data-v-b2d018fa:last-child {
+  margin-bottom: 0;
+}
+.detail-block .item-row .item-name.data-v-b2d018fa {
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+  display: block;
+}
+.detail-block .item-row .item-info.data-v-b2d018fa {
+  font-size: 11px;
+  color: #999;
+}
+.detail-block .item-row .nutri-tags.data-v-b2d018fa {
+  display: flex;
+  gap: 4px;
+}
+.detail-block .item-row .nutri-tags .n-tag.data-v-b2d018fa {
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.detail-block .item-row .nutri-tags .n-tag.c.data-v-b2d018fa {
+  background: #eef7ff;
+  color: #007aff;
+}
+.detail-block .item-row .nutri-tags .n-tag.p.data-v-b2d018fa {
+  background: #fff7ee;
+  color: #ff9500;
+}
+.detail-block .item-row .nutri-tags .n-tag.f.data-v-b2d018fa {
+  background: #fff2f1;
+  color: #ff3b30;
+}
+.detail-block .item-row .intensity-tag.data-v-b2d018fa {
+  font-size: 10px;
+  background: #f5f5f7;
+  color: #666;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.loading-box.data-v-b2d018fa, .empty-box.data-v-b2d018fa {
+  padding: 100rpx 0;
+  text-align: center;
+}
+.loading-box .loading-text.data-v-b2d018fa, .loading-box .empty-text.data-v-b2d018fa, .empty-box .loading-text.data-v-b2d018fa, .empty-box .empty-text.data-v-b2d018fa {
+  font-size: 13px;
+  color: #999;
+}
+.loading-box .empty-icon.data-v-b2d018fa, .empty-box .empty-icon.data-v-b2d018fa {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 20rpx;
+}

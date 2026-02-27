@@ -1,0 +1,7 @@
+{
+  "name": "getExercises",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}
