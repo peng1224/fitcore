@@ -1,0 +1,7 @@
+{
+  "name": "sync-daily-data",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}
